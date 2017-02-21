@@ -65,7 +65,7 @@ Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résu
 Dans le cas où il y a un problème de connexion avec la base de donnée locale, l’utilisateur doit être informé que sa liste de livres n’est pas disponible. 
 Dans le cas où le scan ne fonctionne pas l’utilisateur doit être informé de l’erreur.
 
-# 3. Le mode hors ligne
+# 3. US Le mode hors ligne
 US06 : Recherche dans la bibliothèque 
 
 En tant qu'utilisateur, je dois pouvoir rechercher dans la bibliothèque afin de pouvoir accéder à mes livres même sans réseau. 
