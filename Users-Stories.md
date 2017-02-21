@@ -112,4 +112,5 @@ Cas critique:
 Si le mot de passe ne contient pas 1 chiffre, 1 majuscule, 1 minuscule et un caractère spécial, l'utilisateur est prévenu et doit en choisir un autre.
 
 US11 : Suppression du compte
+
 En tant qu'utilisateur, je dois pouvoir supprimer mon compte afin de ne plus faire partie de la base de donnée
