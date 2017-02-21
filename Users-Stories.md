@@ -26,7 +26,7 @@ Cas critiques :
 Dans le cas où l’application n’arrive pas à scanner l’ISBN, l’utilisateur doit être informé sur la saisie manuelle de l’ISBN pour charger automatiquement le livre dans la bibliothèque virtuelle.
 
 
-2. US concernant la vérification de la présence d’un livre dans la bibliothèque personnelle
+# 2. US concernant la vérification de la présence d’un livre dans la bibliothèque personnelle
 
 US03 : Vérifier si un livre est dans la bibliothèque personnelle par recherche manuelle
 
