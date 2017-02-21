@@ -93,6 +93,7 @@ En tant qu'utilisateur, je dois pouvoir créer un compte avec :
 - mot de passe avec 1 chiffre, 1 majuscule, 1 minuscule et un caractère spécial
 - image profil?
 - genre?
+
 Afin d'avoir accès à l'application
 
 Cas critique:
@@ -104,6 +105,7 @@ En tant qu'utilisateur, je dois pouvoir modifier :
 - mot de passe
 - image profil?
 - genre?
+
 Afin de mettre à jour mes informations
 
 Cas critique:
