@@ -83,3 +83,31 @@ Dans le cas où l'application trouve le même auteur mais pas le même titre, el
 US08 : Pas d'accès à la communauté
 
 En tant qu'utilisateur, je ne peux pas accéder à la communauté. 
+
+#4. Gestion globale du compte
+
+US09 : Création du compte
+
+En tant qu'utilisateur, je dois pouvoir créer un compte avec :
+- pseudo
+- mot de passe avec 1 chiffre, 1 majuscule, 1 minuscule et un caractère spécial
+- image profil?
+- genre?
+Afin d'avoir accès à l'application
+
+Cas critique:
+Si le pseudo saisi existe déjà, l'utilisateur est prévenu qu'il existe déjà et il lui est demandé d'en choisir un autre.
+Si le mot de passe ne contient pas 1 chiffre, 1 majuscule, 1 minuscule et un caractère spécial, l'utilisateur est prévenu et doit en choisir un autre.
+
+US10 : Modification du compte
+En tant qu'utilisateur, je dois pouvoir modifier : 
+- mot de passe
+- image profil?
+- genre?
+Afin de mettre à jour mes informations
+
+Cas critique:
+Si le mot de passe ne contient pas 1 chiffre, 1 majuscule, 1 minuscule et un caractère spécial, l'utilisateur est prévenu et doit en choisir un autre.
+
+US11 : Suppression du compte
+En tant qu'utilisateur, je dois pouvoir supprimer mon compte afin de ne plus faire partie de la base de donnée
