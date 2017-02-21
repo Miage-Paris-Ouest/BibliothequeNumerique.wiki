@@ -1,1 +1,2 @@
-Welcome to the BibliothequeNumerique wiki!
+Bienvenue sur le wiki du projet Bibliothèque numérique. 
+Vous trouverez ici toutes les informations relatives aux projets, tel que le cahier des charges et les Users Stories, qui nous sont utiles pour notre gestion de projet. 
