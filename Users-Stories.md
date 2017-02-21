@@ -64,3 +64,22 @@ Dans le cas où l’utilisateur fait sa recherche et que l’application ne reto
 Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résultats, l’application doit lui retourner le nombre de résultat avec la liste de toutes les œuvres correspondant à sa recherche.
 Dans le cas où il y a un problème de connexion avec la base de donnée locale, l’utilisateur doit être informé que sa liste de livres n’est pas disponible. 
 Dans le cas où le scan ne fonctionne pas l’utilisateur doit être informé de l’erreur.
+
+# 3. Le mode hors ligne
+US06 : Recherche dans la bibliothèque 
+
+En tant qu'utilisateur, je dois pouvoir rechercher dans la bibliothèque afin de pouvoir accéder à mes livres même sans réseau. 
+
+US07 : Ajout manuel et synchronisation
+
+En tant qu'utilisateur, je dois pouvoir ajouter un livre manuellement afin que les données du livre soient complétées lors de la reconnexion du réseau.
+
+Cas critique : 
+
+Dans le cas où le livre n'est pas trouvé, l'application va proposé un livre ou un auteur qui se rapproche le plus de la demande. 
+Dans le cas où l'application trouve le même titre mais avec un auteur différent ou ressemblant, elle propose l'auteur du livre correspondant. 
+Dans le cas où l'application trouve le même auteur mais pas le même titre, elle propose les titres des livres de cet auteur qui se rapproche de la demande de l'utilisateur. 
+
+US08 : Pas d'accès à la communauté
+
+En tant qu'utilisateur, je ne peux pas accéder à la communauté. 
