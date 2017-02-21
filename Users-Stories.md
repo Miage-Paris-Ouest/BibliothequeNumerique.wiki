@@ -20,15 +20,22 @@ Dans le cas de la saisie manuelle, l’utilisateur doit être informé qu’il n
 US02 : Ajouter le livre par scan :
 
 En tant qu’utilisateur, je dois pouvoir scanner le code barre d’un livre afin de l’ajouter dans ma bibliothèque numérique.
-
+Possibilité de modifier des champs manuellement.
 Cas critiques :
 
 Dans le cas où l’application n’arrive pas à scanner l’ISBN, l’utilisateur doit être informé sur la saisie manuelle de l’ISBN. Pour charger automatiquement le livre dans la bibliothèque virtuelle.
 
+US03 : Rechercher un livre manuellement :
+
+En tant qu'utilisateur, je dois pouvoir rechercher manuellement :
+- le titre
+- l'auteur
+Afin d'ajouter un livre.
+
 
 # 2. US vérification de la présence d’un livre dans la bibliothèque personnelle
 
-US03 : Vérifier si un livre est dans la bibliothèque personnelle par la saisie manuelle
+US04 : Vérifier si un livre est dans la bibliothèque personnelle par la saisie manuelle
 
 En tant qu’utilisateur, je dois pouvoir saisir manuellement un livre afin de voir si j'ai le livre dans ma bibliothèque.
 
@@ -47,7 +54,7 @@ Dans le cas où l’utilisateur fait sa recherche et que l’application ne reto
 Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résultats, l’application doit lui afficher le nombre de résultat avec la liste de toutes les œuvres correspondant à sa recherche.
 Dans le cas où il y a un problème de connexion avec la base de donnée locale, l’utilisateur doit être informé que sa liste de livres n’est pas disponible.
 
-US04 : Vérifier si un livre est dans la bibliothèque personnelle par scan
+US05 : Vérifier si un livre est dans la bibliothèque personnelle par scan
 
 En tant qu’utilisateur, je dois pouvoir scanner le code barre d’un livre pour le chercher dans ma bibliothèque virtuelle afin de voir si je le possède déjà.
 
@@ -57,4 +64,3 @@ Dans le cas où l’utilisateur fait sa recherche et que l’application ne reto
 Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résultats, l’application doit lui retourner le nombre de résultat avec la liste de toutes les œuvres correspondant à sa recherche.
 Dans le cas où il y a un problème de connexion avec la base de donnée locale, l’utilisateur doit être informé que sa liste de livres n’est pas disponible. 
 Dans le cas où le scan ne fonctionne pas l’utilisateur doit être informé de l’erreur.
-
