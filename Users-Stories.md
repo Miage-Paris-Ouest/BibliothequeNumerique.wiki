@@ -115,3 +115,17 @@ Si le mot de passe ne contient pas 1 chiffre, 1 majuscule, 1 minuscule et un car
 US11 : Suppression du compte
 
 En tant qu'utilisateur, je dois pouvoir supprimer mon compte afin de ne plus faire partie de la base de donnée
+
+#5. US 12 Conservation des données 
+L'utilisateur doit pouvoir conserver ses données en cas de changement de support. 
+Les données à conserver sont : 
+* l'intégralité du compte
+* la bibliothèque personnelle 
+* la wishlist 
+* les personnes ayant accès à la wishlist 
+
+#6. US 13 Notion de statut pour chaque livre 
+L'utilisateur doit pouvoir choisir un statut pour chacun de ses livres. 
+Un statut peut être : Lu, Prêté, Possédé et Non Lu 
+
+#7 Collection/Tri/Filtre 
