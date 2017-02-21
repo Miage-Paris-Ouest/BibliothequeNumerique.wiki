@@ -101,6 +101,7 @@ Si le pseudo saisi existe déjà, l'utilisateur est prévenu qu'il existe déjà
 Si le mot de passe ne contient pas 1 chiffre, 1 majuscule, 1 minuscule et un caractère spécial, l'utilisateur est prévenu et doit en choisir un autre.
 
 US10 : Modification du compte
+
 En tant qu'utilisateur, je dois pouvoir modifier : 
 - mot de passe
 - image profil?
