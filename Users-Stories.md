@@ -1,5 +1,5 @@
 # 1. US concernant l’ajout de livre 
-US01 : Remplissage manuel des informations d’un livre dans l’application
+US01 : Alimentation manuelle des informations d’un livre dans l’application
 
 En tant qu’utilisateur, je dois pouvoir rentrer manuellement un livre dans ma bibliothèque numérique. Les informations obligatoires sont :
 - le type
@@ -7,32 +7,32 @@ En tant qu’utilisateur, je dois pouvoir rentrer manuellement un livre dans ma 
 - le titre
 Les informations optionnelles sont :
 - la photo de couverture
-- ISBN
-- catégorie
-- date de publication 
-- langue
+- l'ISBN
+- la catégorie
+- la date de publication 
+- la langue
 
 Cas critiques :
 
-Dans le cas où il manque une information obligatoire, l’utilisateur doit être averti par message du champs manquant.
-Dans le cas de la saisie manuelle, l’utilisateur doit être informé qu’il ne pourra pas retrouver son livre via le scan si l’ISBN n’est pas renseigné, malgré que ça soit un champs optionnel.
+Dans le cas où il manque une information obligatoire, l’utilisateur doit être averti par message du champ manquant.
+Dans le cas de la saisie manuelle, l’utilisateur doit être informé qu’il ne pourra pas retrouver son livre dans le cadre d'une recherche (avec le scan) étant donné que l'ISBN n'a pas été renseigné. Même si c'est un champ optionnel, on en a besoin pour la recherche.
 
-US02 : Ajoutée le livre par scan :
+US02 : Ajouter le livre par scan :
 
 En tant qu’utilisateur, je dois pouvoir scanner le code barre d’un livre afin de l’ajouter dans ma bibliothèque numérique.
 
 Cas critiques :
 
-Dans le cas où l’application n’arrive pas à scanner l’ISBN, l’utilisateur doit être informé sur la saisie manuelle de l’ISBN pour charger automatiquement le livre dans la bibliothèque virtuelle.
+Dans le cas où l’application n’arrive pas à scanner l’ISBN, l’utilisateur doit être informé sur la saisie manuelle de l’ISBN. Pour charger automatiquement le livre dans la bibliothèque virtuelle.
 
 
-# 2. US concernant la vérification de la présence d’un livre dans la bibliothèque personnelle
+# 2. US vérification de la présence d’un livre dans la bibliothèque personnelle
 
-US03 : Vérifier si un livre est dans la bibliothèque personnelle par recherche manuelle
+US03 : Vérifier si un livre est dans la bibliothèque personnelle par la saisie manuelle
 
-En tant qu’utilisateur, je dois pouvoir rechercher en mode manuel un livre se situant dans ma bibliothèque numérique afin de voir si je possède le livre ou pas.
+En tant qu’utilisateur, je dois pouvoir saisir manuellement un livre afin de voir si j'ai le livre dans ma bibliothèque.
 
-Les champs de recherche possible sont :
+Les champs de recherche possibles sont :
 - le titre
 - l’ISBN
 - l’auteur
@@ -43,9 +43,9 @@ Les champs de recherche possible sont :
 
 Cas critiques :
 
-Dans le cas où l’utilisateur fait sa recherche et que l’application retourne aucun résultat, l’application doit lui afficher un message pour lui dire qu’il n’y a pas de livres correspondant à sa recherche.
-Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résultats, l’application doit lui retourner le nombre de résultat avec la liste de toutes les oeuvres correspondant à sa recherche.
-Dans le cas où il y a un problème de connexion avec la base de donnée locale informer l’utilisateur que sa liste de livre n’est pas disponible.
+Dans le cas où l’utilisateur fait sa recherche et que l’application ne retourne aucun résultat, l’application doit lui dire qu’il n’y a pas de livres correspondant à sa recherche.
+Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résultats, l’application doit lui afficher le nombre de résultat avec la liste de toutes les œuvres correspondant à sa recherche.
+Dans le cas où il y a un problème de connexion avec la base de donnée locale, l’utilisateur doit être informé que sa liste de livres n’est pas disponible.
 
 US04 : Vérifier si un livre est dans la bibliothèque personnelle par scan
 
@@ -53,8 +53,8 @@ En tant qu’utilisateur, je dois pouvoir scanner le code barre d’un livre pou
 
 Cas critiques :
 
-Dans le cas où l’utilisateur fait sa recherche et que l’application retourne aucun résultat, l’application doit lui afficher un message pour lui dire qu’il n’y a pas de livres correspondant à sa recherche.
-Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résultats, l’application doit lui retourner le nombre de résultat avec la liste de toutes les oeuvres correspondant à sa recherche.
-Dans le cas où il y a un problème de connexion avec la base de donnée locale informer l’utilisateur que sa liste de livre n’est pas disponible. 
+Dans le cas où l’utilisateur fait sa recherche et que l’application ne retourne aucun résultat, l’application doit lui afficher un message pour lui dire qu’il n’y a pas de livres correspondant à sa recherche.
+Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résultats, l’application doit lui retourner le nombre de résultat avec la liste de toutes les œuvres correspondant à sa recherche.
+Dans le cas où il y a un problème de connexion avec la base de donnée locale, l’utilisateur doit être informé que sa liste de livres n’est pas disponible. 
 Dans le cas où le scan ne fonctionne pas l’utilisateur doit être informé de l’erreur.
 
