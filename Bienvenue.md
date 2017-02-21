@@ -1,0 +1,1 @@
+Le Wiki va nous servir à écrire les points importants de notre projet, tel que les users stories, le cahier des charges, etc. Et également de montrer l'avancement de notre projet. 
