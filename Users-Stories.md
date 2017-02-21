@@ -58,4 +58,3 @@ Dans le cas où l’utilisateur fait sa recherche et qu’il y a plusieurs résu
 Dans le cas où il y a un problème de connexion avec la base de donnée locale, l’utilisateur doit être informé que sa liste de livres n’est pas disponible. 
 Dans le cas où le scan ne fonctionne pas l’utilisateur doit être informé de l’erreur.
 
-Moi ça marche :p 
