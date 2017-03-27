@@ -3,6 +3,8 @@ Vous trouverez ici toutes les informations relatives aux projets, tel que le cah
 
 Pour suivre l'avancement du projet, il est possible d'aller dans l'onglet "Projet" de ce Github (onglet à gauche de celui du Wiki où en cliquant [ICI](https://github.com/Miage-Paris-Ouest/BibliothequeNumerique/projects?query=is%3Aopen). Chaque "projet" correspond à une semaine de cours et donc un Sprint. 
 
+Les mockups pour la création des layouts sont disponibles à cette adresse : [ICI](https://univparisouest.mybalsamiq.com/projects/bibliothequevirtuelle/grid)
+
 Réalisées
 ***
 * 1
